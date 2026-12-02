@@ -52,7 +52,7 @@ func (h Handler) PutUserSendVerificationEmail(ctx context.Context, inputDtoPath 
 	u := "/api/rest/public/user/" + inputDtoPath.Id.Native() + "/send-verification-email"
 
 	var queryParams []string
-	if param, ok := inputDtoQuery.App.Get(); ok {
+	if param := inputDtoQuery.App; param != nil {
 		queryParams = append(queryParams, "app="+url.QueryEscape(param.Native()))
 	}
 

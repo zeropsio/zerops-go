@@ -20,7 +20,7 @@ type GithubAuth struct {
 	Email        types.StringNull           `json:"email"`
 	PromoCode    types.StringNull           `json:"promoCode"`
 	Reference    types.StringNull           `json:"reference"`
-	ClaimZcpPool types.BoolNull             `json:"claimZcpPool"`
+	ClaimZcpPool types.BoolNull             `json:"claimZcpPool"` // Deprecated
 	App          *enum.UserCreatedByAppEnum `json:"app"`
 }
 

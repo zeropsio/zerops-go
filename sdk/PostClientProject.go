@@ -17,7 +17,7 @@ import (
 )
 
 type PostClientProjectResponse struct {
-	success            output.Project
+	success            output.ProjectCreate
 	err                error
 	responseHeaders    http.Header
 	responseStatusCode int
@@ -27,7 +27,7 @@ func (r PostClientProjectResponse) OutputInterface() (output interface{}, err er
 	return r.success, r.err
 }
 
-func (r PostClientProjectResponse) Output() (output output.Project, err error) {
+func (r PostClientProjectResponse) Output() (output output.ProjectCreate, err error) {
 	return r.success, r.err
 }
 

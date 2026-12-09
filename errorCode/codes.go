@@ -471,4 +471,11 @@ const (
 	UnsupportedPublicGitRepositoryUrl                        ErrorCode = "unsupportedPublicGitRepositoryUrl"
 	ElkPublicPortAlreadyOccupied                             ErrorCode = "elkPublicPortAlreadyOccupied"
 	ElkLogstashMissing                                       ErrorCode = "elkLogstashMissing"
+	ProjectPoolNotFound                                      ErrorCode = "projectPoolNotFound"
+	ProjectPoolNameInvalid                                   ErrorCode = "projectPoolNameInvalid"
+	ProjectPoolNameUnavailable                               ErrorCode = "projectPoolNameUnavailable"
+	ProjectPoolItemTtlInvalid                                ErrorCode = "projectPoolItemTtlInvalid"
+	ProjectPoolLocationInvalid                               ErrorCode = "projectPoolLocationInvalid"
+	ProjectPoolImportYamlInvalid                             ErrorCode = "projectPoolImportYamlInvalid"
+	ProjectPoolNotEmpty                                      ErrorCode = "projectPoolNotEmpty"
 )

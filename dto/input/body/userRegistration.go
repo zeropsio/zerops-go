@@ -23,7 +23,7 @@ type UserRegistration struct {
 	Reference    types.StringNull           `json:"reference"`
 	Token        types.TextNull             `json:"token"`
 	Passkey      types.BoolNull             `json:"passkey"`
-	ClaimZcpPool types.BoolNull             `json:"claimZcpPool"`
+	ClaimZcpPool types.BoolNull             `json:"claimZcpPool"` // Deprecated
 	App          *enum.UserCreatedByAppEnum `json:"app"`
 }
 

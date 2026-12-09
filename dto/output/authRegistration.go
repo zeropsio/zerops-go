@@ -14,5 +14,5 @@ type AuthRegistration struct {
 	User       *User            `json:"user"`
 	Auth       AuthFull         `json:"auth"`
 	WebAuthn   *WebAuthnOptions `json:"webAuthn"`
-	ZcpClaimed types.Bool       `json:"zcpClaimed"`
+	ZcpClaimed types.Bool       `json:"zcpClaimed"` // Deprecated
 }

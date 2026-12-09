@@ -28,6 +28,7 @@ type PostProject struct {
 	SshIsolation     types.StringNull        `json:"sshIsolation"`
 	MaxCreditLimit   types.DecimalNull       `json:"maxCreditLimit"`
 	Location         stringId.LocationIdNull `json:"location"`
+	ClaimPool        types.StringNull        `json:"claimPool"`
 }
 
 func (dto PostProject) GetName() types.String {
@@ -65,6 +66,9 @@ func (dto PostProject) GetMaxCreditLimit() types.DecimalNull {
 }
 func (dto PostProject) GetLocation() stringId.LocationIdNull {
 	return dto.Location
+}
+func (dto PostProject) GetClaimPool() types.StringNull {
+	return dto.ClaimPool
 }
 
 type PostProjectUserRoles []ProjectUserRole
@@ -108,6 +112,7 @@ func (dto *PostProject) UnmarshalJSON(b []byte) error {
 		SshIsolation     types.StringNull
 		MaxCreditLimit   types.DecimalNull
 		Location         stringId.LocationIdNull
+		ClaimPool        types.StringNull
 	}{}
 	err := json.Unmarshal(b, &aux)
 	if err != nil {
@@ -147,6 +152,7 @@ func (dto *PostProject) UnmarshalJSON(b []byte) error {
 	dto.SshIsolation = aux.SshIsolation
 	dto.MaxCreditLimit = aux.MaxCreditLimit
 	dto.Location = aux.Location
+	dto.ClaimPool = aux.ClaimPool
 
 	return nil
 }

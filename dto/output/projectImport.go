@@ -16,6 +16,7 @@ type ProjectImport struct {
 	ProjectId     uuid.ProjectId             `json:"projectId"`
 	ProjectName   types.String               `json:"projectName"`
 	ServiceStacks ProjectImportServiceStacks `json:"serviceStacks"`
+	PoolClaimed   types.Bool                 `json:"poolClaimed"`
 }
 
 type ProjectImportServiceStacks []ProjectImportServiceStack

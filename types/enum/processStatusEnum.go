@@ -8,7 +8,6 @@ const (
 	ProcessStatusEnumPending     = ProcessStatusEnum("PENDING")
 	ProcessStatusEnumRunning     = ProcessStatusEnum("RUNNING")
 	ProcessStatusEnumRollbacking = ProcessStatusEnum("ROLLBACKING")
-	ProcessStatusEnumCanceling   = ProcessStatusEnum("CANCELING")
 	ProcessStatusEnumFinished    = ProcessStatusEnum("FINISHED")
 	ProcessStatusEnumFailed      = ProcessStatusEnum("FAILED")
 	ProcessStatusEnumCanceled    = ProcessStatusEnum("CANCELED")
@@ -53,13 +52,13 @@ func (enum ProcessStatusEnum) Is(values ...ProcessStatusEnum) bool {
 
 func ProcessStatusEnumAllStrings() []string {
 	return []string{
-		string(ProcessStatusEnumPending), string(ProcessStatusEnumRunning), string(ProcessStatusEnumRollbacking), string(ProcessStatusEnumCanceling), string(ProcessStatusEnumFinished), string(ProcessStatusEnumFailed), string(ProcessStatusEnumCanceled),
+		string(ProcessStatusEnumPending), string(ProcessStatusEnumRunning), string(ProcessStatusEnumRollbacking), string(ProcessStatusEnumFinished), string(ProcessStatusEnumFailed), string(ProcessStatusEnumCanceled),
 	}
 }
 
 func ProcessStatusEnumAll() []ProcessStatusEnum {
 	return []ProcessStatusEnum{
-		ProcessStatusEnumPending, ProcessStatusEnumRunning, ProcessStatusEnumRollbacking, ProcessStatusEnumCanceling, ProcessStatusEnumFinished, ProcessStatusEnumFailed, ProcessStatusEnumCanceled,
+		ProcessStatusEnumPending, ProcessStatusEnumRunning, ProcessStatusEnumRollbacking, ProcessStatusEnumFinished, ProcessStatusEnumFailed, ProcessStatusEnumCanceled,
 	}
 }
 
@@ -69,7 +68,7 @@ func ProcessStatusEnumAllPublic() []ProcessStatusEnum {
 
 func ProcessStatusEnumAllPrivate() []ProcessStatusEnum {
 	return []ProcessStatusEnum{
-		ProcessStatusEnumPending, ProcessStatusEnumRunning, ProcessStatusEnumRollbacking, ProcessStatusEnumCanceling, ProcessStatusEnumFinished, ProcessStatusEnumFailed, ProcessStatusEnumCanceled,
+		ProcessStatusEnumPending, ProcessStatusEnumRunning, ProcessStatusEnumRollbacking, ProcessStatusEnumFinished, ProcessStatusEnumFailed, ProcessStatusEnumCanceled,
 	}
 }
 
@@ -87,10 +86,6 @@ func (enum ProcessStatusEnum) IsRunning() bool {
 
 func (enum ProcessStatusEnum) IsRollbacking() bool {
 	return enum.Is(ProcessStatusEnumRollbacking)
-}
-
-func (enum ProcessStatusEnum) IsCanceling() bool {
-	return enum.Is(ProcessStatusEnumCanceling)
 }
 
 func (enum ProcessStatusEnum) IsFinished() bool {

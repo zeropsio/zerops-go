@@ -171,6 +171,7 @@ const (
 	UnableToCreateProcess                                    ErrorCode = "unableToCreateProcess"
 	CreateProcessQueuedProjectProcessCountExceeded           ErrorCode = "createProcessQueuedProjectProcessCountExceeded"
 	CreateProcessClientNotVerified                           ErrorCode = "createProcessClientNotVerified"
+	CreateProcessPaused                                      ErrorCode = "createProcessPaused"
 	IsNotPossibleToEditAnotherUser                           ErrorCode = "isNotPossibleToEditAnotherUser"
 	ActiveServiceStackExistsInProject                        ErrorCode = "activeServiceStackExistsInProject"
 	InvalidOldPassword                                       ErrorCode = "invalidOldPassword"

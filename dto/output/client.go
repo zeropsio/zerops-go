@@ -21,4 +21,5 @@ type Client struct {
 	VerifiedByTopUp         types.Bool                            `json:"verifiedByTopUp"`
 	VerifiedManually        types.Bool                            `json:"verifiedManually"`
 	WelcomeCreditWithheld   *enum.ClientWelcomeCreditWithheldEnum `json:"welcomeCreditWithheld"`
+	AutoScalingTrimProfile  ClientAutoScalingTrimProfile          `json:"autoScalingTrimProfile"`
 }
